@@ -1,0 +1,80 @@
+@charset "utf-8";
+@namespace epub "http://www.idpf.org/2007/ops";
+
+
+[epub|type~="bridgehead"]{
+	display: inline-block;
+	font-style: italic;
+	max-width: 60%;
+	text-align: justify;
+	text-indent: 0;
+}
+
+/* dl{
+	margin: 1em 0;
+}
+
+dd{
+	margin-left: 40px;
+}
+
+dl dd p:nth-of-type(odd) strong{
+	font-weight: bold;
+}
+
+dl dd p:nth-of-type(2){
+	display: none;
+	font-size: smaller;
+	font-style: italic;
+	font-variant: small-caps;
+	text-indent: 0;
+}
+
+dl dd p:nth-of-type(even) span:first-of-type{
+	font-size: 1em;
+	margin-right: 1em;
+} */
+
+/* figure{
+	break-inside: avoid;
+}
+
+figure img{
+	display: block;
+	margin: auto;
+	max-width: 100%;
+}
+
+figcaption{
+	font-size: smaller;
+	font-style: italic;
+	margin: 1em;
+}
+
+figure.full-page{
+	break-after: page;
+	break-before: page;
+	margin: 0;
+	max-height: 100vh;
+	text-align: center;
+}
+
+@supports(display: flex){
+	figure.full-page{
+		display: flex;
+		flex-direction: column;
+	}
+
+	figure.full-page img{
+		height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@supports(display: grid){
+	figure.full-page{
+		display: grid;
+		grid-template-rows: 1fr auto;
+		max-height: 100%;
+	}
+} */
